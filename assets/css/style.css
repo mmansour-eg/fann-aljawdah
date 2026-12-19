@@ -575,7 +575,7 @@ body.is-leaving{opacity:0;transition:opacity .2s ease}
 @media(max-width:560px){.steps{grid-template-columns:1fr}}
 
 /* ---------- testimonials (hidden until real quotes arrive) ---------- */
-.testi{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.testi{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 .testi__card{margin:0;padding:26px 24px;background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow-1);position:relative}
 .testi__card::before{content:"”";position:absolute;top:6px;inset-inline-end:20px;font-family:"HeadAr",serif;font-size:56px;color:var(--sand-200);line-height:1}
 .testi__card blockquote{margin:0 0 16px;font-size:16px;line-height:1.9;color:var(--ink)}
